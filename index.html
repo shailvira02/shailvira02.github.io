@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shail · Software engineer</title>
+<meta name="description" content="Shail is a software engineer who takes applications from requirements to production, with a cloud and DevOps background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #eef2f6; --grid: #d6dde6; --ink: #14213d; --muted: #55627a;
+    --mark: #ffd23f; --line: #14213d;
+    --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --paper: #0f1626; --grid: #1b2640; --ink: #eef2f6; --muted: #9aa8c2; --line: #eef2f6; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background-color: var(--paper);
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 32px 32px; color: var(--ink);
+    font-family: var(--body); font-size: 1.05rem; line-height: 1.6;
+  }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem; padding: 1.5rem 0; }
+  header.top .name { font-family: var(--display); font-weight: 800; font-size: 1.2rem; text-decoration: none; }
+  nav a { margin-left: 1.25rem; text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--ink); text-decoration: underline; text-decoration-color: var(--mark); text-decoration-thickness: 3px; text-underline-offset: 4px; }
+
+  .hero { padding: 4.5rem 0 4rem; }
+  h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2.4rem, 7.5vw, 4.8rem); line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 1.5rem; max-width: 16ch; }
+  h1 .hl { background: linear-gradient(transparent 58%, var(--mark) 58%, var(--mark) 92%, transparent 92%); }
+  .lead { max-width: 56ch; color: var(--muted); font-size: 1.15rem; margin: 0 0 2rem; }
+  .actions { display: flex; gap: .75rem; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: .7rem 1.2rem; border: 2px solid var(--line); font-weight: 500; text-decoration: none; }
+  .btn.primary { background: var(--ink); color: var(--paper); }
+  .btn:hover { background: var(--mark); color: #14213d; border-color: var(--mark); }
+
+  section { padding: 3rem 0; border-top: 2px solid var(--line); background: var(--paper); }
+  h2 { font-family: var(--display); font-size: 1.8rem; margin: 0 0 1.5rem; letter-spacing: -0.02em; }
+
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { padding: 1.1rem 0; border-bottom: 1px solid var(--grid); }
+  .rows li:last-child { border-bottom: 0; }
+  .rows h3 { margin: 0 0 .2rem; font-family: var(--display); font-size: 1.2rem; }
+  .rows p { margin: 0; color: var(--muted); max-width: 62ch; }
+
+  .job { margin: 0 0 1.25rem; }
+  .job h3 { margin: 0; font-family: var(--display); font-size: 1.25rem; }
+  .job .when { color: var(--muted); margin: 0 0 1rem; }
+  .job h4 { margin: 1.25rem 0 .5rem; font-family: var(--display); font-size: 1rem; color: var(--muted); }
+  .job ul { margin: 0; padding-left: 1.2rem; max-width: 66ch; }
+  .job li { margin-bottom: .5rem; }
+
+  dl.skills { display: grid; grid-template-columns: 11rem 1fr; gap: .9rem 1.5rem; margin: 0; }
+  dl.skills dt { font-family: var(--display); font-weight: 800; }
+  dl.skills dd { margin: 0; color: var(--muted); }
+  @media (max-width: 600px) { dl.skills { grid-template-columns: 1fr; gap: .1rem; } dl.skills dd { margin-bottom: .8rem; } }
+
+  .edu p { margin: 0 0 .9rem; max-width: 62ch; }
+  .edu .muted { color: var(--muted); }
+  footer { padding: 2rem 0 3rem; color: var(--muted); border-top: 2px solid var(--line); background: var(--paper); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="name" href="#">Shail</a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>I take software from requirement to <span class="hl">production</span>.</h1>
+      <p class="lead">Software engineer in banking technology. I work end to end: gathering requirements, building, deploying, testing and reporting. Seven years of cloud and DevOps work means what I build is easy to run, and I build with AI agents too.</p>
+      <div class="actions">
+        <a class="btn primary" href="#work">See my work</a>
+        <!-- EDIT: your GitHub username -->
+        <a class="btn" href="https://github.com/YOUR-USERNAME">Open GitHub</a>
+      </div>
+    </div>
+
+    <section id="work">
+      <h2>Selected work</h2>
+      <ul class="rows">
+        <li>
+          <h3>A production reporting application built with AI agents</h3>
+          <p>Built and deployed an application that serves multiple users for regulatory and other reporting, developed with Claude and other AI agents.</p>
+        </li>
+        <li>
+          <h3>Deployments 60% faster</h3>
+          <p>Designed CI/CD pipelines across TeamCity, Jenkins and GitLab for Java microservices.</p>
+        </li>
+        <li>
+          <h3>About 40% less AWS spend</h3>
+          <p>Wrote Python Lambda utilities triggered by EventBridge that switch off cloud resources that aren't needed.</p>
+        </li>
+        <li>
+          <h3>Repeatable environments</h3>
+          <p>Automated AWS provisioning with Terraform, CloudFormation and CHEF so every environment is auditable and can be recreated.</p>
+        </li>
+        <li>
+          <h3>Business apps shipped in a month</h3>
+          <p>Took a Flask API and a Django application from business requirements to production in one month, and replatformed an app into a single place for business workflows, analytics engines and agentic AI.</p>
+        </li>
+        <li>
+          <h3>Migration to GitLab</h3>
+          <p>Moved code repositories from Bitbucket to GitLab and rebuilt the CI/CD pipelines there.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <h3>Software Engineer, Barclays, Pune</h3>
+        <p class="when">July 2019 to present. Started in DevOps and now deliver applications end to end.</p>
+        <h4>Today</h4>
+        <ul>
+          <li>Own delivery from start to finish: gather requirements from the business, build the application, deploy it, test it and produce the reports users rely on.</li>
+          <li>Built and shipped a production application for regulatory and other reporting, working with Claude and other AI agents.</li>
+          <li>Took a Flask API and a Django application to production in one month, and replatformed an app into one place for business workflows and analytics engines.</li>
+          <li>Work on MLOps frameworks that let the business run their own models.</li>
+          <li>Mentor and onboard new team members.</li>
+        </ul>
+        <h4>Earlier, in DevOps</h4>
+        <ul>
+          <li>Set the DevOps roadmap for cloud and on-prem deployments, improving delivery across 10+ applications.</li>
+          <li>Built automation on AWS Lambda, SQS and S3, including weekly EBS snapshots and scheduled instance starts for patching.</li>
+          <li>Connected microservices to on-prem monitoring (Netcool) and AWS CloudWatch, and wrote a health-check script that reports across environments.</li>
+          <li>Built an AWS-based Flask application that several teams use for development and testing, and took it through production handover.</li>
+          <li>Added SonarQube and Veracode security scans to service pipelines.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Cloud</dt><dd>AWS (EC2, S3, RDS, Lambda, VPC, IAM, KMS, SSM, Glue, Athena, Lake Formation, CloudWatch, load balancers), Terraform, CloudFormation, CHEF</dd>
+        <dt>CI/CD</dt><dd>Jenkins, GitLab CI/CD, TeamCity, Bitbucket Pipelines</dd>
+        <dt>Code</dt><dd>Python (Flask, Django), Shell, SQL, Java</dd>
+        <dt>Operations</dt><dd>Netcool, Autosys, SonarQube, Veracode, Docker, Kubernetes</dd>
+        <dt>Data</dt><dd>Spark, Pandas</dd>
+        <dt>AI tools</dt><dd>Claude Code, GitLab Duo, AI agents</dd>
+        <dt>Delivery</dt><dd>Requirements gathering, testing, reporting, architecture design, Git, GitLab, Jira</dd>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education and certifications</h2>
+      <div class="edu">
+        <p><strong>B.Tech in Computer Engineering</strong>, K J Somaiya College of Engineering, Mumbai<br><span class="muted">2015 to 2019</span></p>
+        <p><strong>AWS Certified Solutions Architect, Associate</strong><br><span class="muted">October 2020</span></p>
+        <p><strong>Business Metrics for Data-Driven Companies</strong><br><span class="muted">October 2018</span></p>
+        <p>At college I headed Resources, Logistics and Security for the Student Council, leading a team of 35+ across three festivals with a combined footfall of 15,000+.</p>
+        <p class="muted">Outside work: current affairs, finance and markets, history.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- EDIT: your profile links -->
+      <p>Find me on <a href="https://github.com/YOUR-USERNAME">GitHub</a> or <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>.</p>
+    </section>
+  </main>
+</div>
+<footer><div class="wrap">Built by hand and hosted on GitHub Pages.</div></footer>
+</body>
+</html>
